@@ -71,5 +71,5 @@
 This repo includes only Frontend part due to the security concerns.
 If you have any questions or want the whole product including Backend part, please feel free to contact us to below contacts.
 
-- E-Mail: hyperbuildx@adamglab.dev
-- Telegram: [@bettyjk_0915](https://t.me/bettyjk_0915)
+- E-Mail: traceyrun2@gmail.com
+- Telegram: [@David19922](https://t.me/David19922)
